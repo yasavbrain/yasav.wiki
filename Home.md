@@ -4,6 +4,7 @@ Welcome to the Yasav wiki!
 Here are listed some projects and techs we use in Yasav app.
 
 - [react-native-i18n](https://github.com/AlexanderZaytsev/react-native-i18n)
+- [ex-react-native-i18n](https://github.com/xcarpentier/ex-react-native-i18n) : Same component as before, except it works on Expo (see [this issue](https://github.com/AlexanderZaytsev/react-native-i18n/issues/77) for details).
 
 ## Common Errors & Tips
 
