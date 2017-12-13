@@ -14,5 +14,10 @@ $ echo fs.inotify.max_user_watches=524288 | sudo tee -a /etc/sysctl.conf && sudo
 ```
 More details on this error [here](https://stackoverflow.com/questions/22475849/node-js-error-enospc/32600959)
 
-Import
-TODO @A
+## Git Vizualisation of the tree
+
+git log --graph --oneline --all
+ 
+
+## Import
+In the package.json of a folder, you can define its name for including. Cf: src/package.json
