@@ -18,6 +18,10 @@ More details on this error [here](https://stackoverflow.com/questions/22475849/n
 
 git log --graph --oneline --all
  
+## Form validation
+
+We thought about using Validate.js for form validation (seems to be powerful and ok to use). 
+We decided not to use it, because we don't need many functions on form validation (just "not empty" basically)
 
 ## Import
 In the package.json of a folder, you can define its name for including. Cf: src/package.json
