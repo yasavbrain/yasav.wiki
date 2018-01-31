@@ -8,11 +8,13 @@ Here are listed some projects and techs we use in Yasav app.
 
 ## Common Errors & Tips
 
-On Linux, if Expo returns an error like ```Error: ENOSPC```, just try to run : 
+- On Linux, if Expo returns an error like ```Error: ENOSPC```, just try to run : 
 ```bash
 $ echo fs.inotify.max_user_watches=524288 | sudo tee -a /etc/sysctl.conf && sudo sysctl -p 
 ```
 More details on this error [here](https://stackoverflow.com/questions/22475849/node-js-error-enospc/32600959)
+
+- Do not use NativeBase's List element, it will be deprecated as said [here](https://github.com/GeekyAnts/NativeBase/issues/1493). Use React Native [FlatList](https://facebook.github.io/react-native/docs/flatlist.html) instead, that has the same behaviour.
 
 ## Git Vizualisation of the tree
 
